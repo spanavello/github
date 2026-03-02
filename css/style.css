@@ -1,21 +1,10 @@
-*{
-    margin: 0;
-    height: 0;
-    width: 0 ;
-}
-
-
-
-.p{
-
-    color: brown;
-}
-
 body {
     
-    background-image: url('caminho/para/sua-imagem.jpg');                
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    background-color: #333;
+    
+    /* Cor do texto do site */
+    color: #ebebeb; 
+    font-family: 'Courier New', monospace; /* Fonte estilo terminal */
 }
