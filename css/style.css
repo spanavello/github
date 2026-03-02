@@ -4,7 +4,11 @@ body {
     background-position: center;
     background-attachment: fixed;
     
-    /* Cor do texto do site */
-    color: #ebebeb; 
+
+    color: #effc42; 
     font-family: 'Courier New', monospace; /* Fonte estilo terminal */
+}
+
+.button{
+    color: brown;
 }
